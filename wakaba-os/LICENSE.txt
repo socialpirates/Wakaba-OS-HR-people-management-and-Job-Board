@@ -1,0 +1,5 @@
+Wakaba OS
+Copyright (c) 2026 Sourav Paul. All rights reserved.
+
+Proprietary software. Copying, cloning, redistributing or modifying this code or
+design without written permission from the creator is not allowed.

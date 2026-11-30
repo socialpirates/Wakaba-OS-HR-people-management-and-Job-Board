@@ -1,0 +1,2378 @@
+{
+ "candidates": {
+  "k01": {
+   "jobId": "j01",
+   "name": "Anjali Roy",
+   "phone": "9830007919",
+   "stage": "Interview scheduled",
+   "iv": "2026-11-27T11:00",
+   "notes": "",
+   "created": 1791779400000,
+   "by": "rahul.s"
+  },
+  "k02": {
+   "jobId": "j01",
+   "name": "Debasish Nandi",
+   "phone": "9830015838",
+   "stage": "Interviewed",
+   "iv": "2026-11-28T11:00",
+   "notes": "",
+   "created": 1791779400000,
+   "by": "rahul.s"
+  },
+  "k03": {
+   "jobId": "j02",
+   "name": "Ritu Saha",
+   "phone": "9830023757",
+   "stage": "Selected",
+   "iv": "2026-11-29T11:00",
+   "notes": "",
+   "created": 1793853000000,
+   "by": "priya.m"
+  },
+  "k04": {
+   "jobId": "j03",
+   "name": "Manoj Kar",
+   "phone": "9830031676",
+   "stage": "Rejected",
+   "iv": "2026-11-30T11:00",
+   "notes": "",
+   "created": 1785731400000,
+   "by": "amit.d"
+  },
+  "k05": {
+   "jobId": "j03",
+   "name": "Sneha Basu",
+   "phone": "9830039595",
+   "stage": "Joined",
+   "iv": "2026-12-01T11:00",
+   "notes": "",
+   "created": 1785731400000,
+   "by": "amit.d"
+  },
+  "k06": {
+   "jobId": "j04",
+   "name": "Tanmoy Dey",
+   "phone": "9830047514",
+   "stage": "Shortlisted",
+   "iv": "2026-12-02T11:00",
+   "notes": "",
+   "created": 1786336200000,
+   "by": "rahul.s"
+  },
+  "k07": {
+   "jobId": "j05",
+   "name": "Pooja Jain",
+   "phone": "9830055433",
+   "stage": "Interview scheduled",
+   "iv": "2026-11-26T11:00",
+   "notes": "",
+   "created": 1792470600000,
+   "by": "priya.m"
+  },
+  "k08": {
+   "jobId": "j05",
+   "name": "Arijit Mitra",
+   "phone": "9830063352",
+   "stage": "Interviewed",
+   "iv": "2026-11-27T11:00",
+   "notes": "",
+   "created": 1792470600000,
+   "by": "priya.m"
+  },
+  "k09": {
+   "jobId": "j06",
+   "name": "Nisha Paul",
+   "phone": "9830071271",
+   "stage": "Selected",
+   "iv": "2026-11-28T11:00",
+   "notes": "",
+   "created": 1793680200000,
+   "by": "amit.d"
+  },
+  "k10": {
+   "jobId": "j07",
+   "name": "Subho Ghosh",
+   "phone": "9830079190",
+   "stage": "Rejected",
+   "iv": "2026-11-29T11:00",
+   "notes": "",
+   "created": 1785040200000,
+   "by": "rahul.s"
+  },
+  "k11": {
+   "jobId": "j07",
+   "name": "Kavita Rao",
+   "phone": "9830087109",
+   "stage": "Joined",
+   "iv": "2026-11-30T11:00",
+   "notes": "",
+   "created": 1785040200000,
+   "by": "rahul.s"
+  },
+  "k12": {
+   "jobId": "j08",
+   "name": "Imran Ali",
+   "phone": "9830095028",
+   "stage": "Shortlisted",
+   "iv": "2026-12-01T11:00",
+   "notes": "",
+   "created": 1788496200000,
+   "by": "priya.m"
+  },
+  "k13": {
+   "jobId": "j09",
+   "name": "Mousumi Sen",
+   "phone": "9830102947",
+   "stage": "Interview scheduled",
+   "iv": "2026-12-02T11:00",
+   "notes": "",
+   "created": 1785817800000,
+   "by": "amit.d"
+  },
+  "k14": {
+   "jobId": "j09",
+   "name": "Sourav Pal",
+   "phone": "9830110866",
+   "stage": "Interviewed",
+   "iv": "2026-11-26T11:00",
+   "notes": "",
+   "created": 1785817800000,
+   "by": "amit.d"
+  },
+  "k15": {
+   "jobId": "j10",
+   "name": "Anjali Roy",
+   "phone": "9830118785",
+   "stage": "Selected",
+   "iv": "2026-11-27T11:00",
+   "notes": "",
+   "created": 1788150600000,
+   "by": "rahul.s"
+  },
+  "k16": {
+   "jobId": "j11",
+   "name": "Debasish Nandi",
+   "phone": "9830126704",
+   "stage": "Rejected",
+   "iv": "2026-11-28T11:00",
+   "notes": "",
+   "created": 1793680200000,
+   "by": "priya.m"
+  },
+  "k17": {
+   "jobId": "j11",
+   "name": "Ritu Saha",
+   "phone": "9830134623",
+   "stage": "Joined",
+   "iv": "2026-11-29T11:00",
+   "notes": "",
+   "created": 1793680200000,
+   "by": "priya.m"
+  },
+  "k18": {
+   "jobId": "j12",
+   "name": "Manoj Kar",
+   "phone": "9830142542",
+   "stage": "Shortlisted",
+   "iv": "2026-11-30T11:00",
+   "notes": "",
+   "created": 1788841800000,
+   "by": "amit.d"
+  }
+ },
+ "clients": {
+  "c01": {
+   "name": "ACME TRADERS",
+   "num1": "9830012345",
+   "num2": "",
+   "poc": "MR RAO",
+   "status": "Contacted",
+   "notes": "",
+   "profile": "",
+   "order": 1
+  },
+  "c02": {
+   "name": "SALT LAKE TECHNOLOGIES",
+   "num1": "9831123456",
+   "num2": "",
+   "poc": "MS BANERJEE",
+   "status": "Follow-up",
+   "notes": "",
+   "profile": "",
+   "order": 2
+  },
+  "c03": {
+   "name": "BENGAL FOODS PVT LTD",
+   "num1": "9830234567",
+   "num2": "",
+   "poc": "MR GHOSH",
+   "status": "Active client",
+   "notes": "",
+   "profile": "",
+   "order": 3
+  },
+  "c04": {
+   "name": "KOLKATA LOGISTICS",
+   "num1": "9874345678",
+   "num2": "",
+   "poc": "MR SHAH",
+   "status": "To contact",
+   "notes": "",
+   "profile": "",
+   "order": 4
+  },
+  "c05": {
+   "name": "SUNRISE HOSPITALS",
+   "num1": "9831456789",
+   "num2": "",
+   "poc": "MS DUTTA",
+   "status": "Contacted",
+   "notes": "",
+   "profile": "",
+   "order": 5
+  },
+  "c06": {
+   "name": "GREENLEAF RETAIL",
+   "num1": "9830567890",
+   "num2": "",
+   "poc": "MR KHAN",
+   "status": "Follow-up",
+   "notes": "",
+   "profile": "",
+   "order": 6
+  },
+  "c07": {
+   "name": "METRO INFRA",
+   "num1": "9874678901",
+   "num2": "",
+   "poc": "MR ROY",
+   "status": "Active client",
+   "notes": "",
+   "profile": "",
+   "order": 7
+  },
+  "c08": {
+   "name": "PIXEL WORKS STUDIO",
+   "num1": "9831789012",
+   "num2": "",
+   "poc": "MS SINHA",
+   "status": "To contact",
+   "notes": "",
+   "profile": "",
+   "order": 8
+  }
+ },
+ "jobs": {
+  "j01": {
+   "company": "ACME TRADERS",
+   "title": "HR Recruiter",
+   "vac": 3,
+   "sMin": 10000,
+   "sMax": 14000,
+   "loc": "Salt Lake",
+   "poc": "MR RAO",
+   "num": "9830012345",
+   "exp": "0 to 2 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1791779400000,
+   "by": "rahul.s",
+   "assignee": "rahul.s",
+   "assignedBy": "owner",
+   "assignedAt": 1791779400000,
+   "deadline": "2026-12-29",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Skipped",
+     "since": "2026-10-15",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "n": 2,
+     "st": "Pending",
+     "since": "2026-11-15",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "n": 3,
+     "st": "Pending",
+     "since": "2026-11-04",
+     "remark": "",
+     "by": "rahul.s"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-15",
+     "v": 1,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-15",
+     "v": 2,
+     "st": "Pending",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-04",
+     "v": 3,
+     "st": "Pending",
+     "remark": "",
+     "by": "rahul.s"
+    }
+   ]
+  },
+  "j02": {
+   "company": "SALT LAKE TECHNOLOGIES",
+   "title": "Accounts Executive",
+   "vac": 4,
+   "sMin": 11000,
+   "sMax": 15500,
+   "loc": "Park Street",
+   "poc": "MS BANERJEE",
+   "num": "9831123456",
+   "exp": "1 to 3 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1793853000000,
+   "by": "priya.m",
+   "assignee": "priya.m",
+   "assignedBy": "owner",
+   "assignedAt": 1793853000000,
+   "deadline": "2026-11-10",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Active",
+     "since": "2026-11-06",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "n": 2,
+     "st": "Pending",
+     "since": "2026-11-18",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "n": 3,
+     "st": "On hold",
+     "since": "2026-11-07",
+     "remark": "Client paused hiring until budget approval",
+     "by": "priya.m"
+    },
+    {
+     "n": 4,
+     "st": "Active",
+     "since": "2026-11-07",
+     "remark": "",
+     "by": "priya.m"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-06",
+     "v": 1,
+     "st": "Active",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-18",
+     "v": 2,
+     "st": "Pending",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-07",
+     "v": 3,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-07",
+     "v": 4,
+     "st": "Active",
+     "remark": "",
+     "by": "priya.m"
+    }
+   ]
+  },
+  "j03": {
+   "company": "BENGAL FOODS PVT LTD",
+   "title": "Sales Executive",
+   "vac": 4,
+   "sMin": 12000,
+   "sMax": 17000,
+   "loc": "New Town",
+   "poc": "MR GHOSH",
+   "num": "9830234567",
+   "exp": "2 to 4 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1785731400000,
+   "by": "amit.d",
+   "assignee": "amit.d",
+   "assignedBy": "owner",
+   "assignedAt": 1785731400000,
+   "deadline": "2026-12-07",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Closed",
+     "since": "2026-10-14",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    },
+    {
+     "n": 2,
+     "st": "Pending",
+     "since": "2026-08-31",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "n": 3,
+     "st": "Skipped",
+     "since": "2026-10-22",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "n": 4,
+     "st": "Challenged",
+     "since": "2026-08-10",
+     "remark": "Candidates not matching salary range",
+     "by": "amit.d"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-14",
+     "v": 1,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-08-31",
+     "v": 2,
+     "st": "Pending",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-10-22",
+     "v": 3,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-08-10",
+     "v": 4,
+     "st": "Challenged",
+     "remark": "Candidates not matching salary range",
+     "by": "amit.d"
+    }
+   ]
+  },
+  "j04": {
+   "company": "KOLKATA LOGISTICS",
+   "title": "Delivery Driver",
+   "vac": 4,
+   "sMin": 13000,
+   "sMax": 18500,
+   "loc": "Howrah",
+   "poc": "MR SHAH",
+   "num": "9874345678",
+   "exp": "3 to 5 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1786336200000,
+   "by": "rahul.s",
+   "assignee": "rahul.s",
+   "assignedBy": "owner",
+   "assignedAt": 1786336200000,
+   "deadline": "2026-12-07",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Active",
+     "since": "2026-08-15",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "n": 2,
+     "st": "Challenged",
+     "since": "2026-11-27",
+     "remark": "Candidates not matching salary range",
+     "by": "rahul.s"
+    },
+    {
+     "n": 3,
+     "st": "Active",
+     "since": "2026-09-16",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "n": 4,
+     "st": "On hold",
+     "since": "2026-08-28",
+     "remark": "Client paused hiring until budget approval",
+     "by": "rahul.s"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-08-15",
+     "v": 1,
+     "st": "Active",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-27",
+     "v": 2,
+     "st": "Challenged",
+     "remark": "Candidates not matching salary range",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-09-16",
+     "v": 3,
+     "st": "Active",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-08-28",
+     "v": 4,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "rahul.s"
+    }
+   ]
+  },
+  "j05": {
+   "company": "SUNRISE HOSPITALS",
+   "title": "Staff Nurse",
+   "vac": 4,
+   "sMin": 14000,
+   "sMax": 20000,
+   "loc": "Behala",
+   "poc": "MS DUTTA",
+   "num": "9831456789",
+   "exp": "0 to 2 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Closed",
+   "created": 1792470600000,
+   "by": "priya.m",
+   "assignee": "priya.m",
+   "assignedBy": "owner",
+   "assignedAt": 1792470600000,
+   "deadline": "2026-12-19",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Skipped",
+     "since": "2026-11-24",
+     "remark": "Client filled this seat internally",
+     "by": "priya.m"
+    },
+    {
+     "n": 2,
+     "st": "Closed",
+     "since": "2026-10-26",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    },
+    {
+     "n": 3,
+     "st": "Closed",
+     "since": "2026-11-12",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    },
+    {
+     "n": 4,
+     "st": "Closed",
+     "since": "2026-11-24",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-24",
+     "v": 1,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-10-26",
+     "v": 2,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-12",
+     "v": 3,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-24",
+     "v": 4,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    }
+   ],
+   "closedAt": "2026-11-26",
+   "closedBy": "priya.m",
+   "closeRemark": "Closing summary: #1 Skipped; #2 Closed; #3 Closed; #4 Closed"
+  },
+  "j06": {
+   "company": "GREENLEAF RETAIL",
+   "title": "Store Manager",
+   "vac": 5,
+   "sMin": 15000,
+   "sMax": 21500,
+   "loc": "Dum Dum",
+   "poc": "MR KHAN",
+   "num": "9830567890",
+   "exp": "1 to 3 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1793680200000,
+   "by": "amit.d",
+   "assignee": "amit.d",
+   "assignedBy": "owner",
+   "assignedAt": 1793680200000,
+   "deadline": "2027-01-09",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Pending",
+     "since": "2026-11-22",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "n": 2,
+     "st": "Active",
+     "since": "2026-11-18",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "n": 3,
+     "st": "Skipped",
+     "since": "2026-11-20",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "n": 4,
+     "st": "On hold",
+     "since": "2026-11-27",
+     "remark": "Client paused hiring until budget approval",
+     "by": "amit.d"
+    },
+    {
+     "n": 5,
+     "st": "Ongoing",
+     "since": "2026-11-17",
+     "remark": "",
+     "by": "amit.d"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-22",
+     "v": 1,
+     "st": "Pending",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-11-18",
+     "v": 2,
+     "st": "Active",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-11-20",
+     "v": 3,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-11-27",
+     "v": 4,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-11-17",
+     "v": 5,
+     "st": "Ongoing",
+     "remark": "",
+     "by": "amit.d"
+    }
+   ]
+  },
+  "j07": {
+   "company": "METRO INFRA",
+   "title": "Site Supervisor",
+   "vac": 4,
+   "sMin": 10000,
+   "sMax": 14000,
+   "loc": "Sector V",
+   "poc": "MR ROY",
+   "num": "9874678901",
+   "exp": "2 to 4 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1785040200000,
+   "by": "rahul.s",
+   "assignee": "rahul.s",
+   "assignedBy": "owner",
+   "assignedAt": 1785040200000,
+   "deadline": "2026-11-15",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Ongoing",
+     "since": "2026-08-26",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "n": 2,
+     "st": "Closed",
+     "since": "2026-08-18",
+     "remark": "Candidate joined and confirmed",
+     "by": "rahul.s"
+    },
+    {
+     "n": 3,
+     "st": "Skipped",
+     "since": "2026-11-02",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "n": 4,
+     "st": "Active",
+     "since": "2026-08-05",
+     "remark": "",
+     "by": "rahul.s"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-08-26",
+     "v": 1,
+     "st": "Ongoing",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-08-18",
+     "v": 2,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-02",
+     "v": 3,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-08-05",
+     "v": 4,
+     "st": "Active",
+     "remark": "",
+     "by": "rahul.s"
+    }
+   ]
+  },
+  "j08": {
+   "company": "PIXEL WORKS STUDIO",
+   "title": "Graphic Designer",
+   "vac": 4,
+   "sMin": 11000,
+   "sMax": 15500,
+   "loc": "Barasat",
+   "poc": "MS SINHA",
+   "num": "9831789012",
+   "exp": "3 to 5 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1788496200000,
+   "by": "priya.m",
+   "assignee": "priya.m",
+   "assignedBy": "owner",
+   "assignedAt": 1788496200000,
+   "deadline": "2027-01-06",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "On hold",
+     "since": "2026-10-17",
+     "remark": "Client paused hiring until budget approval",
+     "by": "priya.m"
+    },
+    {
+     "n": 2,
+     "st": "Skipped",
+     "since": "2026-10-31",
+     "remark": "Client filled this seat internally",
+     "by": "priya.m"
+    },
+    {
+     "n": 3,
+     "st": "Ongoing",
+     "since": "2026-11-20",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "n": 4,
+     "st": "Pending",
+     "since": "2026-09-19",
+     "remark": "",
+     "by": "priya.m"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-17",
+     "v": 1,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-10-31",
+     "v": 2,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-20",
+     "v": 3,
+     "st": "Ongoing",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-09-19",
+     "v": 4,
+     "st": "Pending",
+     "remark": "",
+     "by": "priya.m"
+    }
+   ]
+  },
+  "j09": {
+   "company": "ACME TRADERS",
+   "title": "Telecaller",
+   "vac": 4,
+   "sMin": 12000,
+   "sMax": 17000,
+   "loc": "Salt Lake",
+   "poc": "MR RAO",
+   "num": "9830012345",
+   "exp": "0 to 2 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1785817800000,
+   "by": "amit.d",
+   "assignee": "amit.d",
+   "assignedBy": "owner",
+   "assignedAt": 1785817800000,
+   "deadline": "2026-12-14",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Closed",
+     "since": "2026-09-16",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    },
+    {
+     "n": 2,
+     "st": "Active",
+     "since": "2026-10-05",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "n": 3,
+     "st": "On hold",
+     "since": "2026-08-09",
+     "remark": "Client paused hiring until budget approval",
+     "by": "amit.d"
+    },
+    {
+     "n": 4,
+     "st": "Skipped",
+     "since": "2026-08-13",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-09-16",
+     "v": 1,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-10-05",
+     "v": 2,
+     "st": "Active",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-08-09",
+     "v": 3,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-08-13",
+     "v": 4,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    }
+   ]
+  },
+  "j10": {
+   "company": "SALT LAKE TECHNOLOGIES",
+   "title": "Warehouse Associate",
+   "vac": 4,
+   "sMin": 13000,
+   "sMax": 18500,
+   "loc": "Park Street",
+   "poc": "MS BANERJEE",
+   "num": "9831123456",
+   "exp": "1 to 3 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Closed",
+   "created": 1788150600000,
+   "by": "rahul.s",
+   "assignee": "rahul.s",
+   "assignedBy": "owner",
+   "assignedAt": 1788150600000,
+   "deadline": "2026-10-30",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Skipped",
+     "since": "2026-11-15",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "n": 2,
+     "st": "Skipped",
+     "since": "2026-11-13",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "n": 3,
+     "st": "Skipped",
+     "since": "2026-09-08",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "n": 4,
+     "st": "Closed",
+     "since": "2026-10-04",
+     "remark": "Candidate joined and confirmed",
+     "by": "rahul.s"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-15",
+     "v": 1,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-13",
+     "v": 2,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-09-08",
+     "v": 3,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-10-04",
+     "v": 4,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "rahul.s"
+    }
+   ],
+   "closedAt": "2026-11-26",
+   "closedBy": "rahul.s",
+   "closeRemark": "Closing summary: #1 Skipped; #2 Skipped; #3 Skipped; #4 Closed"
+  },
+  "j11": {
+   "company": "BENGAL FOODS PVT LTD",
+   "title": "Receptionist",
+   "vac": 3,
+   "sMin": 14000,
+   "sMax": 20000,
+   "loc": "New Town",
+   "poc": "MR GHOSH",
+   "num": "9830234567",
+   "exp": "2 to 4 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1793680200000,
+   "by": "priya.m",
+   "assignee": "priya.m",
+   "assignedBy": "owner",
+   "assignedAt": 1793680200000,
+   "deadline": "2026-12-07",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Skipped",
+     "since": "2026-11-25",
+     "remark": "Client filled this seat internally",
+     "by": "priya.m"
+    },
+    {
+     "n": 2,
+     "st": "Ongoing",
+     "since": "2026-11-23",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "n": 3,
+     "st": "Challenged",
+     "since": "2026-11-24",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-25",
+     "v": 1,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-23",
+     "v": 2,
+     "st": "Ongoing",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-24",
+     "v": 3,
+     "st": "Challenged",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    }
+   ]
+  },
+  "j12": {
+   "company": "KOLKATA LOGISTICS",
+   "title": "Software Tester",
+   "vac": 3,
+   "sMin": 15000,
+   "sMax": 21500,
+   "loc": "Howrah",
+   "poc": "MR SHAH",
+   "num": "9874345678",
+   "exp": "3 to 5 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1788841800000,
+   "by": "amit.d",
+   "assignee": "amit.d",
+   "assignedBy": "owner",
+   "assignedAt": 1788841800000,
+   "deadline": "2026-11-04",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "On hold",
+     "since": "2026-10-22",
+     "remark": "Client paused hiring until budget approval",
+     "by": "amit.d"
+    },
+    {
+     "n": 2,
+     "st": "Pending",
+     "since": "2026-11-06",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "n": 3,
+     "st": "Ongoing",
+     "since": "2026-09-29",
+     "remark": "",
+     "by": "amit.d"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-22",
+     "v": 1,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-11-06",
+     "v": 2,
+     "st": "Pending",
+     "remark": "",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-09-29",
+     "v": 3,
+     "st": "Ongoing",
+     "remark": "",
+     "by": "amit.d"
+    }
+   ]
+  },
+  "j13": {
+   "company": "SUNRISE HOSPITALS",
+   "title": "Field Executive",
+   "vac": 4,
+   "sMin": 10000,
+   "sMax": 14000,
+   "loc": "Behala",
+   "poc": "MS DUTTA",
+   "num": "9831456789",
+   "exp": "0 to 2 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1792557000000,
+   "by": "rahul.s",
+   "assignee": "rahul.s",
+   "assignedBy": "owner",
+   "assignedAt": 1792557000000,
+   "deadline": "2027-01-04",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Pending",
+     "since": "2026-11-03",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "n": 2,
+     "st": "Closed",
+     "since": "2026-11-08",
+     "remark": "Candidate joined and confirmed",
+     "by": "rahul.s"
+    },
+    {
+     "n": 3,
+     "st": "Active",
+     "since": "2026-11-05",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "n": 4,
+     "st": "On hold",
+     "since": "2026-11-15",
+     "remark": "Client paused hiring until budget approval",
+     "by": "rahul.s"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-03",
+     "v": 1,
+     "st": "Pending",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-08",
+     "v": 2,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-05",
+     "v": 3,
+     "st": "Active",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-15",
+     "v": 4,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "rahul.s"
+    }
+   ]
+  },
+  "j14": {
+   "company": "GREENLEAF RETAIL",
+   "title": "Billing Clerk",
+   "vac": 3,
+   "sMin": 11000,
+   "sMax": 15500,
+   "loc": "Dum Dum",
+   "poc": "MR KHAN",
+   "num": "9830567890",
+   "exp": "1 to 3 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1793334600000,
+   "by": "priya.m",
+   "assignee": "priya.m",
+   "assignedBy": "owner",
+   "assignedAt": 1793334600000,
+   "deadline": "2026-12-14",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "On hold",
+     "since": "2026-11-11",
+     "remark": "Client paused hiring until budget approval",
+     "by": "priya.m"
+    },
+    {
+     "n": 2,
+     "st": "Challenged",
+     "since": "2026-11-07",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    },
+    {
+     "n": 3,
+     "st": "Active",
+     "since": "2026-11-25",
+     "remark": "",
+     "by": "priya.m"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-11",
+     "v": 1,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-07",
+     "v": 2,
+     "st": "Challenged",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-25",
+     "v": 3,
+     "st": "Active",
+     "remark": "",
+     "by": "priya.m"
+    }
+   ]
+  },
+  "j15": {
+   "company": "METRO INFRA",
+   "title": "Quality Inspector",
+   "vac": 3,
+   "sMin": 12000,
+   "sMax": 17000,
+   "loc": "Sector V",
+   "poc": "MR ROY",
+   "num": "9874678901",
+   "exp": "2 to 4 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Closed",
+   "created": 1782966600000,
+   "by": "amit.d",
+   "assignee": "amit.d",
+   "assignedBy": "owner",
+   "assignedAt": 1782966600000,
+   "deadline": "2026-08-31",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Skipped",
+     "since": "2026-10-01",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "n": 2,
+     "st": "Skipped",
+     "since": "2026-08-30",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "n": 3,
+     "st": "Closed",
+     "since": "2026-07-23",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-01",
+     "v": 1,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-08-30",
+     "v": 2,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-07-23",
+     "v": 3,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    }
+   ],
+   "closedAt": "2026-11-26",
+   "closedBy": "amit.d",
+   "closeRemark": "Closing summary: #1 Skipped; #2 Skipped; #3 Closed"
+  },
+  "j16": {
+   "company": "PIXEL WORKS STUDIO",
+   "title": "Content Writer",
+   "vac": 2,
+   "sMin": 13000,
+   "sMax": 18500,
+   "loc": "Barasat",
+   "poc": "MS SINHA",
+   "num": "9831789012",
+   "exp": "3 to 5 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1791779400000,
+   "by": "rahul.s",
+   "assignee": "rahul.s",
+   "assignedBy": "owner",
+   "assignedAt": 1791779400000,
+   "deadline": "2026-12-18",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Skipped",
+     "since": "2026-10-26",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "n": 2,
+     "st": "Pending",
+     "since": "2026-11-12",
+     "remark": "",
+     "by": "rahul.s"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-26",
+     "v": 1,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-11-12",
+     "v": 2,
+     "st": "Pending",
+     "remark": "",
+     "by": "rahul.s"
+    }
+   ]
+  },
+  "j17": {
+   "company": "ACME TRADERS",
+   "title": "Customer Support",
+   "vac": 4,
+   "sMin": 14000,
+   "sMax": 20000,
+   "loc": "Salt Lake",
+   "poc": "MR RAO",
+   "num": "9830012345",
+   "exp": "0 to 2 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1791088200000,
+   "by": "priya.m",
+   "assignee": "priya.m",
+   "assignedBy": "owner",
+   "assignedAt": 1791088200000,
+   "deadline": "2026-11-18",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Ongoing",
+     "since": "2026-10-04",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "n": 2,
+     "st": "Active",
+     "since": "2026-10-30",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "n": 3,
+     "st": "Challenged",
+     "since": "2026-10-27",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    },
+    {
+     "n": 4,
+     "st": "Challenged",
+     "since": "2026-11-09",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-04",
+     "v": 1,
+     "st": "Ongoing",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-10-30",
+     "v": 2,
+     "st": "Active",
+     "remark": "",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-10-27",
+     "v": 3,
+     "st": "Challenged",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    },
+    {
+     "d": "2026-11-09",
+     "v": 4,
+     "st": "Challenged",
+     "remark": "Candidates not matching salary range",
+     "by": "priya.m"
+    }
+   ]
+  },
+  "j18": {
+   "company": "SALT LAKE TECHNOLOGIES",
+   "title": "Electrician",
+   "vac": 3,
+   "sMin": 15000,
+   "sMax": 21500,
+   "loc": "Park Street",
+   "poc": "MS BANERJEE",
+   "num": "9831123456",
+   "exp": "1 to 3 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1792297800000,
+   "by": "amit.d",
+   "assignee": "amit.d",
+   "assignedBy": "owner",
+   "assignedAt": 1792297800000,
+   "deadline": "2027-01-17",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Closed",
+     "since": "2026-11-19",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    },
+    {
+     "n": 2,
+     "st": "Challenged",
+     "since": "2026-11-28",
+     "remark": "Candidates not matching salary range",
+     "by": "amit.d"
+    },
+    {
+     "n": 3,
+     "st": "Skipped",
+     "since": "2026-10-21",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-11-19",
+     "v": 1,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-11-28",
+     "v": 2,
+     "st": "Challenged",
+     "remark": "Candidates not matching salary range",
+     "by": "amit.d"
+    },
+    {
+     "d": "2026-10-21",
+     "v": 3,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "amit.d"
+    }
+   ]
+  },
+  "j19": {
+   "company": "BENGAL FOODS PVT LTD",
+   "title": "Digital Marketer",
+   "vac": 3,
+   "sMin": 10000,
+   "sMax": 14000,
+   "loc": "New Town",
+   "poc": "MR GHOSH",
+   "num": "9830234567",
+   "exp": "2 to 4 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Open",
+   "created": 1786422600000,
+   "by": "rahul.s",
+   "assignee": "rahul.s",
+   "assignedBy": "owner",
+   "assignedAt": 1786422600000,
+   "deadline": "2026-12-29",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "On hold",
+     "since": "2026-09-30",
+     "remark": "Client paused hiring until budget approval",
+     "by": "rahul.s"
+    },
+    {
+     "n": 2,
+     "st": "Pending",
+     "since": "2026-10-11",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "n": 3,
+     "st": "Skipped",
+     "since": "2026-10-01",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-09-30",
+     "v": 1,
+     "st": "On hold",
+     "remark": "Client paused hiring until budget approval",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-10-11",
+     "v": 2,
+     "st": "Pending",
+     "remark": "",
+     "by": "rahul.s"
+    },
+    {
+     "d": "2026-10-01",
+     "v": 3,
+     "st": "Skipped",
+     "remark": "Client filled this seat internally",
+     "by": "rahul.s"
+    }
+   ]
+  },
+  "j20": {
+   "company": "KOLKATA LOGISTICS",
+   "title": "Office Assistant",
+   "vac": 1,
+   "sMin": 11000,
+   "sMax": 15500,
+   "loc": "Howrah",
+   "poc": "MR SHAH",
+   "num": "9874345678",
+   "exp": "3 to 5 years",
+   "req": "Good communication; Basic computer knowledge; Local candidates preferred",
+   "status": "Closed",
+   "created": 1790915400000,
+   "by": "priya.m",
+   "assignee": "priya.m",
+   "assignedBy": "owner",
+   "assignedAt": 1790915400000,
+   "deadline": "2026-12-01",
+   "vacs": [
+    {
+     "n": 1,
+     "st": "Closed",
+     "since": "2026-10-30",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    }
+   ],
+   "hist": [
+    {
+     "d": "2026-10-30",
+     "v": 1,
+     "st": "Closed",
+     "remark": "Candidate joined and confirmed",
+     "by": "priya.m"
+    }
+   ],
+   "closedAt": "2026-11-26",
+   "closedBy": "priya.m",
+   "closeRemark": "Closing summary: #1 Closed"
+  }
+ },
+ "users": {
+  "amit.d": {
+   "name": "Amit Das",
+   "status": "active",
+   "perms": {
+    "add": true,
+    "edit": true,
+    "status": true,
+    "numbers": true,
+    "reqDelete": true
+   },
+   "salt": "02a1b2c3d4e5f607",
+   "hash": "7fe01af4950944574f1f1b34946d3d8ddc3c24633ddb7e3982bfb034e5d05fcb",
+   "pwAt": 1793507400000,
+   "created": 1793507400000,
+   "by": "owner"
+  },
+  "priya.m": {
+   "name": "Priya Mukherjee",
+   "status": "active",
+   "perms": {
+    "add": true,
+    "edit": true,
+    "status": true,
+    "numbers": true,
+    "reqDelete": true
+   },
+   "salt": "01a1b2c3d4e5f607",
+   "hash": "775c48d25f2b1434b65093e8b747edd01ada29decd2a2f66646033e9084bae7a",
+   "pwAt": 1793507400000,
+   "created": 1793507400000,
+   "by": "owner"
+  },
+  "rahul.s": {
+   "name": "Rahul Sen",
+   "status": "active",
+   "perms": {
+    "add": true,
+    "edit": true,
+    "status": true,
+    "numbers": true,
+    "reqDelete": true
+   },
+   "salt": "00a1b2c3d4e5f607",
+   "hash": "7295d3f3421393084578034dd3ea82fff6150c369d56e52c12d9c001897ca641",
+   "pwAt": 1793507400000,
+   "created": 1793507400000,
+   "by": "owner"
+  }
+ },
+ "attendance": {
+  "amit.d_2026-11-24": {
+   "user": "amit.d",
+   "date": "2026-11-24",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795492140000,
+     "out": 1795505100000,
+     "inLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795507500000,
+     "out": 1795523340000,
+     "inLoc": {
+      "lat": 22.545199999999998,
+      "lng": 88.3426,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795523340000,
+   "decidedBy": "owner",
+   "decidedAt": 1795502140000
+  },
+  "amit.d_2026-11-25": {
+   "user": "amit.d",
+   "date": "2026-11-25",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795578540000,
+     "out": 1795591500000,
+     "inLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795593900000,
+     "out": 1795609740000,
+     "inLoc": {
+      "lat": 22.545199999999998,
+      "lng": 88.3426,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795609740000,
+   "decidedBy": "owner",
+   "decidedAt": 1795588540000
+  },
+  "amit.d_2026-11-26": {
+   "user": "amit.d",
+   "date": "2026-11-26",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795664940000,
+     "out": 1795677900000,
+     "inLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795680300000,
+     "out": 1795696140000,
+     "inLoc": {
+      "lat": 22.545199999999998,
+      "lng": 88.3426,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795696140000,
+   "decidedBy": "owner",
+   "decidedAt": 1795674940000
+  },
+  "amit.d_2026-11-27": {
+   "user": "amit.d",
+   "date": "2026-11-27",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795751340000,
+     "out": 1795764300000,
+     "inLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795766700000,
+     "out": 1795782540000,
+     "inLoc": {
+      "lat": 22.545199999999998,
+      "lng": 88.3426,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795782540000,
+   "decidedBy": "owner",
+   "decidedAt": 1795761340000
+  },
+  "amit.d_2026-11-30": {
+   "user": "amit.d",
+   "date": "2026-11-30",
+   "mode": "WFO",
+   "status": "pending",
+   "sessions": [
+    {
+     "in": 1796010540000,
+     "out": 1796023500000,
+     "inLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5448,
+      "lng": 88.3426,
+      "acc": 30
+     }
+    }
+   ],
+   "hb": 1796023500000
+  },
+  "priya.m_2026-11-24": {
+   "user": "priya.m",
+   "date": "2026-11-24",
+   "mode": "WFH",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795495320000,
+     "out": 1795508280000,
+     "inLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795510680000,
+     "out": 1795526520000,
+     "inLoc": {
+      "lat": 22.5962,
+      "lng": 88.2636,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795526520000,
+   "decidedBy": "owner",
+   "decidedAt": 1795505320000
+  },
+  "priya.m_2026-11-26": {
+   "user": "priya.m",
+   "date": "2026-11-26",
+   "mode": "WFH",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795668120000,
+     "out": 1795681080000,
+     "inLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795683480000,
+     "out": 1795699320000,
+     "inLoc": {
+      "lat": 22.5962,
+      "lng": 88.2636,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795699320000,
+   "decidedBy": "owner",
+   "decidedAt": 1795678120000
+  },
+  "priya.m_2026-11-27": {
+   "user": "priya.m",
+   "date": "2026-11-27",
+   "mode": "WFH",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795754520000,
+     "out": 1795767480000,
+     "inLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795769880000,
+     "out": 1795785720000,
+     "inLoc": {
+      "lat": 22.5962,
+      "lng": 88.2636,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795785720000,
+   "decidedBy": "owner",
+   "decidedAt": 1795764520000
+  },
+  "priya.m_2026-11-30": {
+   "user": "priya.m",
+   "date": "2026-11-30",
+   "mode": "WFH",
+   "status": "pending",
+   "sessions": [
+    {
+     "in": 1796013720000,
+     "out": 1796026680000,
+     "inLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5958,
+      "lng": 88.2636,
+      "acc": 30
+     }
+    }
+   ],
+   "hb": 1796026680000
+  },
+  "rahul.s_2026-11-24": {
+   "user": "rahul.s",
+   "date": "2026-11-24",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795491300000,
+     "out": 1795504260000,
+     "inLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795506660000,
+     "out": 1795522500000,
+     "inLoc": {
+      "lat": 22.573,
+      "lng": 88.3639,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795522500000,
+   "decidedBy": "owner",
+   "decidedAt": 1795501300000
+  },
+  "rahul.s_2026-11-25": {
+   "user": "rahul.s",
+   "date": "2026-11-25",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795577700000,
+     "out": 1795590660000,
+     "inLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795593060000,
+     "out": 1795608900000,
+     "inLoc": {
+      "lat": 22.573,
+      "lng": 88.3639,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795608900000,
+   "decidedBy": "owner",
+   "decidedAt": 1795587700000
+  },
+  "rahul.s_2026-11-26": {
+   "user": "rahul.s",
+   "date": "2026-11-26",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795664100000,
+     "out": 1795677060000,
+     "inLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795679460000,
+     "out": 1795695300000,
+     "inLoc": {
+      "lat": 22.573,
+      "lng": 88.3639,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795695300000,
+   "decidedBy": "owner",
+   "decidedAt": 1795674100000
+  },
+  "rahul.s_2026-11-27": {
+   "user": "rahul.s",
+   "date": "2026-11-27",
+   "mode": "WFO",
+   "status": "approved",
+   "sessions": [
+    {
+     "in": 1795750500000,
+     "out": 1795763460000,
+     "inLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 30
+     }
+    },
+    {
+     "in": 1795765860000,
+     "out": 1795781700000,
+     "inLoc": {
+      "lat": 22.573,
+      "lng": 88.3639,
+      "acc": 22
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 28
+     },
+     "auto": true
+    }
+   ],
+   "hb": 1795781700000,
+   "decidedBy": "owner",
+   "decidedAt": 1795760500000
+  },
+  "rahul.s_2026-11-30": {
+   "user": "rahul.s",
+   "date": "2026-11-30",
+   "mode": "WFO",
+   "status": "pending",
+   "sessions": [
+    {
+     "in": 1796009700000,
+     "out": 1796022660000,
+     "inLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 25
+     },
+     "outLoc": {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "acc": 30
+     }
+    }
+   ],
+   "hb": 1796022660000
+  }
+ },
+ "buckets": {
+  "amit.d": {
+   "Casual": 12,
+   "Sick": 6,
+   "Earned": 18,
+   "year": 2026
+  },
+  "priya.m": {
+   "Casual": 10,
+   "Sick": 8,
+   "Earned": 12,
+   "year": 2026
+  },
+  "rahul.s": {
+   "Casual": 12,
+   "Sick": 8,
+   "Earned": 15,
+   "year": 2026
+  }
+ },
+ "holidays": {
+  "2026-12-25": {
+   "date": "2026-12-25",
+   "name": "Christmas Day"
+  },
+  "2027-01-01": {
+   "date": "2027-01-01",
+   "name": "New Year's Day"
+  },
+  "2027-01-26": {
+   "date": "2027-01-26",
+   "name": "Republic Day"
+  },
+  "2027-05-01": {
+   "date": "2027-05-01",
+   "name": "Labour Day"
+  },
+  "2027-08-15": {
+   "date": "2027-08-15",
+   "name": "Independence Day"
+  },
+  "2027-10-02": {
+   "date": "2027-10-02",
+   "name": "Gandhi Jayanti"
+  },
+  "2027-12-25": {
+   "date": "2027-12-25",
+   "name": "Christmas Day"
+  }
+ },
+ "leaves": {
+  "l01": {
+   "user": "rahul.s",
+   "type": "Casual",
+   "from": "2026-12-28",
+   "to": "2026-12-30",
+   "days": 3,
+   "reason": "Family function",
+   "status": "pending",
+   "created": 1794288601000
+  },
+  "l02": {
+   "user": "priya.m",
+   "type": "Sick",
+   "from": "2026-11-18",
+   "to": "2026-11-19",
+   "days": 2,
+   "reason": "Fever",
+   "status": "approved",
+   "created": 1794288602000,
+   "remark": "Get well soon",
+   "decidedBy": "owner",
+   "decidedAt": 1794475800000
+  },
+  "l03": {
+   "user": "amit.d",
+   "type": "Earned",
+   "from": "2026-12-14",
+   "to": "2026-12-18",
+   "days": 5,
+   "reason": "Travel",
+   "status": "approved",
+   "created": 1794288603000,
+   "remark": "",
+   "decidedBy": "owner",
+   "decidedAt": 1794475800000
+  },
+  "l04": {
+   "user": "rahul.s",
+   "type": "Casual",
+   "from": "2026-10-12",
+   "to": "2026-10-12",
+   "days": 1,
+   "reason": "Personal work",
+   "status": "declined",
+   "created": 1794288604000,
+   "remark": "Client deadline that week",
+   "decidedBy": "owner",
+   "decidedAt": 1794475800000
+  },
+  "l05": {
+   "user": "priya.m",
+   "type": "Casual",
+   "from": "2026-12-07",
+   "to": "2026-12-08",
+   "days": 2,
+   "reason": "Wedding",
+   "status": "pending",
+   "created": 1794288605000
+  }
+ }
+}

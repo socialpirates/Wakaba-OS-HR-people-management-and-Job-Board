@@ -1,0 +1,1 @@
+{ "name": "wakaba-os-tests", "private": true, "scripts": { "build": "python3 build-test-page.py", "test": "python3 build-test-page.py && node audit-main.js && node audit-admin-edge.js && node audit-ai-quality.js" }, "devDependencies": { "playwright": "^1.45.0" } }
